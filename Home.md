@@ -1,1 +1,1 @@
-Welcome to the Fantasy-Hockey wiki!
+Welcome to my fantasy hockey league. My goal with this project is to build a fully functional fantasy hockey website and then later provide deep-learning neural networks for stat predictions.
